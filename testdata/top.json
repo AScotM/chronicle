@@ -1,0 +1,16 @@
+{
+  "items": [
+    {
+      "project": "en.wikipedia",
+      "access": "all-access",
+      "year": "2025",
+      "month": "01",
+      "day": "15",
+      "articles": [
+        {"article": "Main_Page", "views": 1200, "rank": 1},
+        {"article": "Vilnius", "views": 900, "rank": 2},
+        {"article": "Astronomy", "views": 500, "rank": 3}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "events": [
+    {
+      "year": 1920,
+      "text": "Synthetic example: a public observatory opens.",
+      "pages": [
+        {
+          "title": "Observatory",
+          "titles": {"normalized": "Observatory"},
+          "content_urls": {"desktop": {"page": "https://en.wikipedia.org/wiki/Observatory"}}
+        }
+      ]
+    },
+    {"year": -120, "text": "Synthetic example: an ancient calendar is recorded.", "pages": []},
+    {"year": 2005, "text": "Synthetic example: an astronomy archive is digitized.", "pages": []}
+  ],
+  "births": [],
+  "deaths": [],
+  "holidays": [{"text": "Synthetic calendar observance.", "pages": []}]
+}
